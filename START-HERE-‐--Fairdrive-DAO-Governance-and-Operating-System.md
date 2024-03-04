@@ -40,7 +40,7 @@ Understand the essential obligations of Fairdrive DAO members, outlining the exp
 
 Explore the specific roles and permissions within Fairdrive DAO, detailing who has the authority to manage the DAO, process member payments, and enact changes within the ecosystem.
 
-[Read more](#)
+[Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Understanding-DAO-Member-Roles-and-Permissions-in-Fairdrive-DAO)
 
 
 # List of Current Team Members
