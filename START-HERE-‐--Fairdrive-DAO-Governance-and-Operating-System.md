@@ -43,11 +43,11 @@ Explore the specific roles and permissions within Fairdrive DAO, detailing who h
 [Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Understanding-DAO-Member-Roles-and-Permissions-in-Fairdrive-DAO)
 
 
-# List of Current Team Members
+# List of Current Team Members (TBA Soon)
 
 Get acquainted with the dedicated individuals behind Fairdrive DAO, categorized by their respective teams: Governance, Marketing, Development, and Beta Testers.
 
-[Read more](#)
+[Read more](#) -> (To Be Added Soon)
 
 # Funding and Financial Management
 
@@ -70,11 +70,11 @@ Discover the heart of our community engagement strategies and the main channels 
 [Read more](#)
 
 
-# Development and Contribution
+# Development and Contribution (TBA Soon)
 
 Explore how Fairdrive DAO approaches development, tracks and recognizes contributions, and provides education and resources for our contributors to thrive and innovate.
 
-[Read more](#)
+[Read more](#) -> (To Be Added Soon)
 
 # Legal Framework and DAO Structure
 
