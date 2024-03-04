@@ -8,7 +8,7 @@ Learn about Fairdrive DAO, its mission, vision, and how to join our community th
 
 Explore the governance structure of Fairdrive DAO, including our reputation-based governance model and the significant role of DRIVE tokens within our ecosystem.
 
-[Read more](#)
+[Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Fairdrive-DAO-Governance-Framework-Overview)
 
 ## Understand Governance Features of Fairdrive DAO
 - [How reputation works](#)
