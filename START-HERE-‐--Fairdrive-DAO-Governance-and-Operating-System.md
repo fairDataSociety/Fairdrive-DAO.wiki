@@ -34,7 +34,7 @@ Discover the journey of becoming a part of Fairdrive DAO, from the onboarding pr
 
 Understand the essential obligations of Fairdrive DAO members, outlining the expectations for active engagement, contribution, and adherence to DAO processes and ethics.
 
-[Read more](#)
+[Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Member-Responsibilities-within-Fairdrive-DAO)
 
 # DAO Member Roles and Permissions
 
