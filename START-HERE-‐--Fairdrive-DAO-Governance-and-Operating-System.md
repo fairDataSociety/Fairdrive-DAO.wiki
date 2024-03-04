@@ -60,7 +60,7 @@ Dive into the financial backbone of Fairdrive DAO, exploring our diverse sources
 
 Learn about Fairdrive DAO's steadfast commitment to privacy and data security, our reliance on self-hosted, open-source solutions, and how we ensure compliance with GDPR and other regulatory standards.
 
-[Read more](#)
+[Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Privacy-and-Data-Security)
 
 
 # Community Engagement and Communication
