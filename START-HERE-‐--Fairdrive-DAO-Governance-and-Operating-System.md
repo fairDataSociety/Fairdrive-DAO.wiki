@@ -80,5 +80,5 @@ Explore how Fairdrive DAO approaches development, tracks and recognizes contribu
 
 Gain insights into the legal foundation and organizational structure of Fairdrive DAO, including our current status and efforts towards formal incorporation.
 
-[Read more](#)
+[Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Legal-Framework-and-DAO-Structure)
 
