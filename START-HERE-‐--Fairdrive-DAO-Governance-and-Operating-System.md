@@ -53,7 +53,7 @@ Get acquainted with the dedicated individuals behind Fairdrive DAO, categorized 
 
 Dive into the financial backbone of Fairdrive DAO, exploring our diverse sources of funding and the strategic approach we take towards managing these resources effectively.
 
-[Read more](#)
+[Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Funding-and-Financial-Management)
 
 
 # Privacy, Data Security, and Compliance
