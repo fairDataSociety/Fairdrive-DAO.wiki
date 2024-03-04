@@ -21,7 +21,7 @@ Explore the governance structure of Fairdrive DAO, including our reputation-base
 
 Delve into the Fairdrive DAO's proposal submission and decision-making process, including guidelines for proposal submission, details on voting procedures and their impact on reputation, and how proposals are evaluated and implemented.
 
-[Read more](#)
+[Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Proposal-and-Voting-Mechanisms)
 
 
 ## Membership
