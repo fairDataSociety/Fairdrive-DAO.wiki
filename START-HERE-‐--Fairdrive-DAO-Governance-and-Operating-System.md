@@ -11,7 +11,7 @@ Explore the governance structure of Fairdrive DAO, including our reputation-base
 [Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Fairdrive-DAO-Governance-Framework-Overview)
 
 ## Understand Governance Features of Fairdrive DAO
-- [How reputation works](#)
+- [How reputation works](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/How-Reputation-Works-in-Fairdrive-DAO)
 - [How Lazy Consensus works](#)
 - [Understanding Motions and Simple Decisions in Fairdrive DAO](#)
 - [Understand Teams](#)
