@@ -4,6 +4,12 @@ Learn about Fairdrive DAO, its mission, vision, and how to join our community th
 
 [Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Introduction-to-Fairdrive-DAO)
 
+# Official Fairdrive DAO Channels
+
+Here are the primary official channels for Fairdrive DAO where you can find updates, engage with the community, and explore our projects.
+
+[Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Official-Fairdrive-DAO-Channels)
+
 # Fairdrive DAO Governance Framework Overview
 
 Explore the governance structure of Fairdrive DAO, including our reputation-based governance model and the significant role of DRIVE tokens within our ecosystem.
