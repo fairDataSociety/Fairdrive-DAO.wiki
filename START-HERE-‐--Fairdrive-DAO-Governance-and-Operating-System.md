@@ -28,7 +28,7 @@ Delve into the Fairdrive DAO's proposal submission and decision-making process, 
 
 Discover the journey of becoming a part of Fairdrive DAO, from the onboarding process for new members, understanding the diverse roles and responsibilities, to the offboarding process. 
 
-[Read more](#)
+[Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Membership-in-Fairdrive-DAO)
 
 # DAO Member Obligations
 
