@@ -4,7 +4,7 @@
 
 Learn about Fairdrive DAO, its mission, vision, and how to join our community through the official channels.
 
-[Read more](#)
+[Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Introduction-to-Fairdrive-DAO)
 
 # Fairdrive DAO Governance Framework Overview
 
