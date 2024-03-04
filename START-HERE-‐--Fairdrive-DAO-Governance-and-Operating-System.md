@@ -30,7 +30,7 @@ Delve into the Fairdrive DAO's proposal submission and decision-making process, 
 [Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Proposal-and-Voting-Mechanisms)
 
 
-## Membership
+# Membership in Fairdrive DAO
 
 Discover the journey of becoming a part of Fairdrive DAO, from the onboarding process for new members, understanding the diverse roles and responsibilities, to the offboarding process. 
 
