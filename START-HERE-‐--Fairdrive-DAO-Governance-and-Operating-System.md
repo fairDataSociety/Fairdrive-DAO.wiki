@@ -13,7 +13,7 @@ Explore the governance structure of Fairdrive DAO, including our reputation-base
 ## Understand Governance Features of Fairdrive DAO
 - [How reputation works](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/How-Reputation-Works-in-Fairdrive-DAO)
 - [How Lazy Consensus works](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/How-Lazy-Consensus-Works-in-Fairdrive-DAO)
-- [Understanding Motions and Simple Decisions in Fairdrive DAO](#)
+- [Understanding Motions and Simple Decisions in Fairdrive DAO](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Understanding-Motions-and-Simple-Decisions-in-Fairdrive-DAO)
 - [Understand Teams](#)
 - [Understanding the Root Level and Team Dynamics in Fairdrive DAO](#)
 
