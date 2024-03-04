@@ -67,7 +67,7 @@ Learn about Fairdrive DAO's steadfast commitment to privacy and data security, o
 
 Discover the heart of our community engagement strategies and the main channels we use to communicate, connect, and collaborate within Fairdrive DAO.
 
-[Read more](#)
+[Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Community-Engagement)
 
 
 # Development and Contribution (TBA Soon)
