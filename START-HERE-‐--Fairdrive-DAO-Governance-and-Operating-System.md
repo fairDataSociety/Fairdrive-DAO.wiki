@@ -1,5 +1,3 @@
-# Fairdrive DAO Governance and Operating System Index
-
 # Introduction to Fairdrive DAO
 
 Learn about Fairdrive DAO, its mission, vision, and how to join our community through the official channels.
