@@ -27,7 +27,3 @@ Permissions determine who can perform specific actions within the DAO, such as m
 ## Motions and Simple Decisions
 
 Motions and Simple Decisions are governed by these roles and permissions, facilitating a governance process that is both inclusive and efficient. Whether it’s paying a member or deciding on a strategic direction, the roles ensure that every action is taken with the appropriate authority and consensus.
-
-## Conclusion
-
-Roles and permissions in Fairdrive DAO are foundational to its governance and operational efficiency. By clearly defining who can do what, Fairdrive DAO maintains a secure, organized, and effective environment that empowers its members to contribute meaningfully while ensuring the organization's goals and values are upheld. This system, inspired by Colony’s model, is adapted to meet the unique needs and aspirations of Fairdrive DAO, reflecting our commitment to a decentralized, member-driven future.
