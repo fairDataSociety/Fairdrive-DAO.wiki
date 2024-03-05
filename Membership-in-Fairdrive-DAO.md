@@ -63,7 +63,3 @@ Fairdrive DAO operates with a clear structure and process for its members, encom
 ### Formal Procedures
 
 - The team announces the member's departure on Discord and records the decision on the Colony platform, ensuring transparency and keeping the community informed.
-
-## Conclusion
-
-The membership framework of Fairdrive DAO is designed to foster a dynamic and engaging environment for all members. By outlining clear processes for onboarding, roles and responsibilities, and offboarding, Fairdrive DAO ensures that its operations remain efficient and aligned with its core values, supporting its mission to champion data sovereignty in a digital age.
