@@ -1,6 +1,6 @@
 ## Fairdrive DAO Proposal Submission and Decision-Making Process
 
-1. **Pre-Proposal Dialogue (Temperature Check):** Initially, members are encouraged to discuss their proposal ideas within the relevant Discord channels. This step allows for a comprehensive understanding of the proposal, enabling members to make informed decisions and offer constructive feedback, potentially refining the proposal before its official submission.
+1. **Pre-Proposal Dialogue (Temperature Check):** Initially, members are encouraged to discuss their proposal ideas within the relevant channels (Official Telegram group and Discussions on GitGHub). This step allows for a comprehensive understanding of the proposal, enabling members to make informed decisions and offer constructive feedback, potentially refining the proposal before its official submission.
 
 2. **Formal Submission on Colony:** Following the preliminary discussions, the proposal is formally submitted on the Colony platform. Depending on its nature, it can be categorized either as a Decision Proposal or a Motion, each adhering to specific guidelines to ensure clarity and purpose.
 
