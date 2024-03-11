@@ -1,14 +1,17 @@
-## Fairdrive DAO Proposal Submission and Decision-Making Process
+# Fairdrive DAO Proposal Submission and Decision-Making Process
 
-1. **Pre-Proposal Dialogue (Temperature Check):** Initially, members are encouraged to discuss their proposal ideas within the relevant channels (Official Telegram group and Discussions on GitGHub). This step allows for a comprehensive understanding of the proposal, enabling members to make informed decisions and offer constructive feedback, potentially refining the proposal before its official submission.
+1. **Pre-Proposal Dialogue (Temperature Check):** Initially, members are encouraged to discuss their proposal ideas within the relevant channels (Official Telegram group and Discussions on GitHub). This step allows for a comprehensive understanding of the proposal, enabling members to make informed decisions and offer constructive feedback, potentially refining the proposal before its official submission.
 
 2. **Formal Submission on Colony:** Following the preliminary discussions, the proposal is formally submitted on the Colony platform. Depending on its nature, it can be categorized either as a Decision Proposal or a Motion, each adhering to specific guidelines to ensure clarity and purpose.
 
-3. **Objection Period for Lazy Consensus:** Upon submission, a 72-hour objection period commences, embodying the Lazy Consensus model. This critical window allows members to review the proposal and, if necessary, raise objections. The absence of objections implies a collective agreement, allowing the proposal to proceed without a formal vote.
+3. **Mandatory Submission of Proposal Links:** Immediately after the proposal's creation on the Colony platform, the proposer must share a direct link to the proposal in the Fairdrive DAO's official channels, specifically the [Telegram group](https://t.me/+_m_6YNIvT0UwMGU8) and [Discussions on GitHub](https://github.com/orgs/fairDataSociety/discussions) under the Proposals category. This step is critical to enhance proposal visibility, ensuring all DAO members have the opportunity to actively review, object to, or support proposals. Failure to share the proposal link in the official channels within two hours of its submission on Colony will result in the proposal being considered unsuccessful by default.
 
-4. **Voting Triggered by Objections:** Should objections arise, a vote is initiated, with DAO members casting their votes in alignment with their reputation. This ensures that voting power is equitably distributed, reflecting each member’s contribution and engagement within the DAO.
+4. **Objection Period for Lazy Consensus:** Upon submission and mandatory link sharing, a 72-hour objection period commences, embodying the Lazy Consensus model. This critical window allows members to review the proposal and, if necessary, raise objections. The absence of objections implies a collective agreement, allowing the proposal to proceed without a formal vote.
 
-5. **Determination of Proposal Outcome:** The voting outcome dictates the proposal’s fate—whether it is to be implemented or shelved. This final step marks the culmination of the proposal process, seamlessly integrating member input and the foundational principles of Fairdrive DAO governance.
+5. **Voting Triggered by Objections:** Should objections arise, a vote is initiated, with DAO members casting their votes in alignment with their reputation. This ensures that voting power is equitably distributed, reflecting each member’s contribution and engagement within the DAO.
+
+6. **Determination of Proposal Outcome:** The voting outcome dictates the proposal’s fate—whether it is to be implemented or shelved. This final step marks the culmination of the proposal process, seamlessly integrating member input and the foundational principles of Fairdrive DAO governance.
+
 
 ## Proposal Submission Guidelines
 
