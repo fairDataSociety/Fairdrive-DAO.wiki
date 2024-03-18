@@ -31,7 +31,7 @@ Delve into the Fairdrive DAO's proposal submission and decision-making process, 
 
 # Fairdrive DAO Treasury Management and Payout Process
 
-Read about how the DAO pays contributors for their work and learn the invoice submission process. 
+Discover how the DAO compensates its contributors for their work and understand the process for submitting invoices.
 
 [Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Fairdrive-DAO-Treasury-Management-and-Payout-Process)
 
