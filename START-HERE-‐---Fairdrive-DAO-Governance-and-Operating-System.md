@@ -29,6 +29,11 @@ Delve into the Fairdrive DAO's proposal submission and decision-making process, 
 
 [Read more](https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Proposal-and-Voting-Mechanisms)
 
+# Fairdrive DAO Treasury Management and Payout Process
+
+Read about how the DAO pays contributors for their work and learn the invoice submission process. 
+
+[Read more] (https://github.com/fairDataSociety/Fairdrive-DAO/wiki/Fairdrive-DAO-Treasury-Management-and-Payout-Process)
 
 # Membership in Fairdrive DAO
 
